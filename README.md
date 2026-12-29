@@ -75,6 +75,6 @@ npm run test:e2e
 - [프로젝트 상세 및 모든 화면](docs/PROJECT_DETAILS.md)
 - [엔진 설계와 재현성](docs/service/ENGINE_ALGORITHMS.md) · [성능 측정](docs/service/FRAME_PERFORMANCE.md)
 - [수치 출처](docs/service/NUMBER_PROVENANCE.md) · [개발·검증](docs/service/DEVELOPMENT.md)
-- [연구 기록](research/README.md) · [초기 PC 구성 플랫폼 아카이브](https://github.com/zohijin-k/Simbly/tree/archive/pc-platform)
+- [연구 기록](research/README.md) · [초기 PC 구성 플랫폼 아카이브](https://github.com/ijinzoh/Simbly/tree/archive/pc-platform)
 
 프로젝트 자체에는 별도 라이선스를 부여하지 않습니다. 사진·데이터 등 제3자 권리는 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)를 따릅니다.
